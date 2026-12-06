@@ -1,0 +1,51 @@
+company_name,domain,adoption_status,domain_authority,country,hiring_status,source_url
+Cloudflare,cloudflare.com,Uses Salesforce only,79,Global,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+OpenAI,openai.com,Uses Salesforce only,75,United States,Not hiring,https://openai.com/policies/sub-processor-list/
+Deloitte,deloitte.com,Uses Salesforce only,74,United States,Hiring (9356 open roles),https://www.deloitte.com/nl/nl/legal/subprocessors.html
+SurveyMonkey,surveymonkey.com,Uses Salesforce only,74,United States,Not hiring,https://de.surveymonkey.com/mp/legal/subprocessor-list/
+Typeform,typeform.com,Uses Salesforce only,73,Spain,Not hiring,https://trust.typeform.com/subprocessors
+Stripe,stripe.com,Uses Salesforce only,71,United States,Hiring (193 open roles),https://stripe.com/en-ch/legal/service-providers
+Jotform,jotform.com,Uses HubSpot only,71,United States,Not hiring,https://www.jotform.com/subprocessors/
+Semrush,semrush.com,Uses Salesforce only,71,United States,Not hiring,https://de.semrush.com/company/legal/sub-processors/
+Atlassian,atlassian.com,Uses Salesforce only,70,United States,Hiring (487 open roles),https://www.atlassian.com/legal/sub-processors
+Docker,docker.com,Uses Salesforce only,69,United States,Not hiring,https://www.docker.com/trust/privacy/sub-processors/
+HackerOne,hackerone.com,Uses Salesforce only,69,United States,Not hiring,https://www.hackerone.com/terms/subprocessors
+DomainTools,domaintools.com,Uses Salesforce only,68,United States,Not hiring,https://trust.domaintools.com/subprocessors
+Redis,redis.io,Uses Salesforce only,68,United States,Not hiring,https://redis.io/legal/subprocessors/
+SOPHOS,sophos.com,Uses Salesforce only,68,United States,Not hiring,https://www.sophos.com/en-gb/legal/sub-processor
+Smartsheet,smartsheet.com,Uses Salesforce only,67,United States,Not hiring,https://jp.smartsheet.com/legal/subprocessors
+HP® Official Site,hp.com,Uses Salesforce only,66,Thailand,Hiring (539 open roles),https://www.hp.com/us-en/privacy/polysubprocessors.html
+Okta,okta.com,Uses Salesforce only,65,United States,Hiring (490 open roles),https://www.okta.com/legal/trustandcompliance/subprocessors/
+Ahrefs,ahrefs.com,Uses HubSpot only,65,Singapore,Not hiring,https://ahrefs.com/legal/subprocessors-list
+Elastic,elastic.co,Uses Salesforce only,64,United States,Hiring (285 open roles),https://www.elastic.co/agreements/external_subprocessors
+Airtable,airtable.com,Uses Salesforce only,64,United States,Not hiring,https://www.airtable.com/company/subprocessors
+ClickUp,clickup.com,Uses Salesforce only,64,United States,Not hiring,https://clickup.com/terms/dpa/subprocessors
+Feedly,feedly.com,Uses HubSpot only,64,United States,Not hiring,https://feedly.com/legal/subprocessors
+BCG Global,bcg.com,Uses Both,63,United States,Hiring (2612 open roles),https://www.bcg.com/about/third-party-sub-processors
+Check Point Software,checkpoint.com,Uses Both,63,United States,Not hiring,https://www.checkpoint.com/sub-processors-list/
+Cvent,cvent.com,Uses Salesforce only,63,United States,Not hiring,https://www.cvent.com/en/gdpr/cvents-affiliates-and-subprocessors
+Flipsnack,flipsnack.com,Uses HubSpot only,63,United States,Not hiring,https://legal.flipsnack.com/flipsnack-sub-processors
+Matterport,matterport.com,Uses Salesforce only,63,Australia,Not hiring,https://matterport.com/legal/matterport-subprocessors
+beehiiv,beehiiv.com,Uses Salesforce only,62,United States,Hiring (1 open roles),https://subprocessors.beehiiv.com/sub-processor-list
+Databricks,databricks.com,Uses Salesforce only,62,United States,Not hiring,https://www.databricks.com/legal/databricks-subprocessors
+Meltwater,meltwater.com,Uses Both,62,Germany,Not hiring,https://www.meltwater.com/en/privacy/subprocessors
+Prezi,prezi.com,Uses Both,62,United States,Not hiring,https://prezi.com/legal/subprocessors/
+Acxiom,acxiom.com,Uses Salesforce only,61,Germany,Not hiring,https://www.acxiom.com/legal/subprocessors/
+Crowdin,crowdin.com,Uses HubSpot only,61,Estonia,Not hiring,https://support.crowdin.com/sub-processors/
+Datadog,datadoghq.com,Uses Salesforce only,61,United States,Not hiring,https://www.datadoghq.com/legal/subprocessors/
+Hackerrank,hackerrank.com,Uses HubSpot only,61,Global,Not hiring,https://appetize.hackerrank.com/subprocessors
+Kinsta®,kinsta.com,Uses HubSpot only,61,United States,Not hiring,https://kinsta.com/legal/subprocessors/
+Veracode,veracode.com,Uses Salesforce only,61,United States,Not hiring,https://www.veracode.com/legal-privacy/subprocessors-notification/
+Yubico,yubico.com,Uses Salesforce only,61,United States,Not hiring,https://www.yubico.com/support/terms-conditions/yubico-subprocessors/
+Doodle,doodle.com,Uses HubSpot only,60,Germany,Hiring (13 open roles),https://doodle.com/en/data-subprocessors/
+Articulate,articulate.com,Uses Salesforce only,60,United States,Not hiring,https://www.articulate.com/trust/gdpr/subprocessors/
+Brightcove,brightcove.com,Uses Salesforce only,60,United States,Not hiring,https://www.brightcove.com/legal/services-subprocessors
+CIS,cisecurity.org,Uses Salesforce only,60,United States,Not hiring,https://www.cisecurity.org/privacy-notice/third-party-subprocessors
+HUMAN Security,humansecurity.com,Uses Salesforce only,60,United States,Not hiring,https://www.humansecurity.com/subprocessors-list/
+Mixmax,mixmax.com,Uses Both,60,United States,Not hiring,https://www.mixmax.com/legal/subprocessors
+MongoDB,mongodb.com,Uses Salesforce only,60,United States,Not hiring,https://www.mongodb.com/products/platform/trust/subprocessors
+Salesloft,salesloft.com,Uses Salesforce only,60,United States,Not hiring,https://www.salesloft.com/legal/clari-subprocessors
+SocialPilot,socialpilot.co,Uses HubSpot only,60,Colombia,Not hiring,https://www.socialpilot.co/data-subprocessors
+Thinkific,thinkific.com,Uses Both,60,United States,Not hiring,https://www.thinkific.com/thinkificsubprocessors/
+ICIMS,icims.com,Uses Salesforce only,59,United States,Hiring (6591 open roles),https://www.icims.com/subprocessors/
+Be My Eyes,bemyeyes.com,Uses HubSpot only,59,United States,Not hiring,https://trust.bemyeyes.com/subprocessors
